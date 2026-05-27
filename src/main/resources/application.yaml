@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: Coupon Api
+  datasource:
+    url: jdbc:h2:mem:coupondb
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  mvc:
+    throw-exception-if-no-handler-found: true
+  web:
+    resource:
+      add-mapping: false
